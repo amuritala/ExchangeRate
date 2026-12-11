@@ -1,0 +1,157 @@
+
+package com.techstackng.corebanking.stub;
+
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlRootElement;
+import jakarta.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Java class for anonymous complex type.
+ * 
+ * <p>The following schema fragment specifies the expected content contained within this class.
+ * 
+ * <pre>{@code
+ * <complexType>
+ *   <complexContent>
+ *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *       <sequence>
+ *         <element name="FCUBS_HEADER" type="{http://fcubs.ofss.com/service/FCUBSCcyService}FCUBS_HEADERType"/>
+ *         <element name="FCUBS_BODY">
+ *           <complexType>
+ *             <complexContent>
+ *               <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+ *                 <sequence>
+ *                   <element name="Ccy-Pair-Details-Full" type="{http://fcubs.ofss.com/service/FCUBSCcyService}CurrencyPairDefn-Full-Type"/>
+ *                 </sequence>
+ *               </restriction>
+ *             </complexContent>
+ *           </complexType>
+ *         </element>
+ *       </sequence>
+ *     </restriction>
+ *   </complexContent>
+ * </complexType>
+ * }</pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "", propOrder = {
+    "fcubsheader",
+    "fcubsbody"
+})
+@XmlRootElement(name = "AUTHORIZECURRENCYPAIRDEFN_FSFS_REQ")
+public class AUTHORIZECURRENCYPAIRDEFNFSFSREQ {
+
+    @XmlElement(name = "FCUBS_HEADER", required = true)
+    protected FCUBSHEADERType fcubsheader;
+    @XmlElement(name = "FCUBS_BODY", required = true)
+    protected AUTHORIZECURRENCYPAIRDEFNFSFSREQ.FCUBSBODY fcubsbody;
+
+    /**
+     * Gets the value of the fcubsheader property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link FCUBSHEADERType }
+     *     
+     */
+    public FCUBSHEADERType getFCUBSHEADER() {
+        return fcubsheader;
+    }
+
+    /**
+     * Sets the value of the fcubsheader property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link FCUBSHEADERType }
+     *     
+     */
+    public void setFCUBSHEADER(FCUBSHEADERType value) {
+        this.fcubsheader = value;
+    }
+
+    /**
+     * Gets the value of the fcubsbody property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link AUTHORIZECURRENCYPAIRDEFNFSFSREQ.FCUBSBODY }
+     *     
+     */
+    public AUTHORIZECURRENCYPAIRDEFNFSFSREQ.FCUBSBODY getFCUBSBODY() {
+        return fcubsbody;
+    }
+
+    /**
+     * Sets the value of the fcubsbody property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link AUTHORIZECURRENCYPAIRDEFNFSFSREQ.FCUBSBODY }
+     *     
+     */
+    public void setFCUBSBODY(AUTHORIZECURRENCYPAIRDEFNFSFSREQ.FCUBSBODY value) {
+        this.fcubsbody = value;
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>{@code
+     * <complexType>
+     *   <complexContent>
+     *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
+     *       <sequence>
+     *         <element name="Ccy-Pair-Details-Full" type="{http://fcubs.ofss.com/service/FCUBSCcyService}CurrencyPairDefn-Full-Type"/>
+     *       </sequence>
+     *     </restriction>
+     *   </complexContent>
+     * </complexType>
+     * }</pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "ccyPairDetailsFull"
+    })
+    public static class FCUBSBODY {
+
+        @XmlElement(name = "Ccy-Pair-Details-Full", required = true)
+        protected CurrencyPairDefnFullType ccyPairDetailsFull;
+
+        /**
+         * Gets the value of the ccyPairDetailsFull property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link CurrencyPairDefnFullType }
+         *     
+         */
+        public CurrencyPairDefnFullType getCcyPairDetailsFull() {
+            return ccyPairDetailsFull;
+        }
+
+        /**
+         * Sets the value of the ccyPairDetailsFull property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link CurrencyPairDefnFullType }
+         *     
+         */
+        public void setCcyPairDetailsFull(CurrencyPairDefnFullType value) {
+            this.ccyPairDetailsFull = value;
+        }
+
+    }
+
+}
