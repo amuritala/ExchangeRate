@@ -1,4 +1,5 @@
-import com.techstackng.corebanking.ExchangeRateService;
+package com.techstackng.corebanking;
+
 import com.techstackng.corebanking.dto.QueryCurrencyExchangeRequest;
 import com.techstackng.corebanking.stub.QUERYCYDRATEEIOFSRES;
 import jakarta.validation.Valid;
